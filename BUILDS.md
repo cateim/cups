@@ -1,3 +1,7 @@
+## 2026-11-15 - reconstrucao
+
+- `2.4.16-ubuntu-20261115.51`: 17 atualizado(s), 0 novo(s), 0 removido(s) de 326 pacotes. CVEs: CVE-2026-112390, CVE-2026-112391, CVE-2026-112392, CVE-2026-112393, CVE-2026-112394, CVE-2026-112395 e mais 32. [relatorio](.github/builds/2.4.16-ubuntu-20261115.51.md)
+
 ## 2026-11-08 - reconstrucao
 
 - `2.4.10-debian-20261108.50`: 3 atualizado(s), 0 novo(s), 0 removido(s) de 316 pacotes. CVEs: CVE-2026-27171, CVE-2026-85091. [relatorio](.github/builds/2.4.10-debian-20261108.50.md)

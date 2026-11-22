@@ -1,37 +1,37 @@
 {
-  "checked_at": "2026-11-15T10:36:53Z",
-  "run": "https://github.com/cateim/cups/actions/runs/43704689664",
+  "checked_at": "2026-11-22T10:58:40Z",
+  "run": "https://github.com/cateim/cups/actions/runs/45014798754",
   "variants": [
     {
       "variant": "debian",
-      "tag": "2.4.10-debian-20261115.51",
+      "tag": "2.4.10-debian-20261122.52",
       "cups": "2.4.10",
       "base_name": "docker.io/library/debian:trixie-20261104-slim",
       "base_digest": "sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2",
       "base_previous": "sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2",
-      "published": false,
-      "reason": "nenhuma mudanca de pacote",
-      "cves": "",
+      "published": true,
+      "reason": "11 atualizado(s), 0 novo(s), 0 removido(s)",
+      "cves": "CVE-2026-129975,CVE-2026-18374,CVE-2026-19499,CVE-2026-19542,CVE-2026-5435,CVE-2026-58055,CVE-2026-6238,CVE-2026-6368,CVE-2026-6791,CVE-2026-77117,CVE-2026-80489,CVE-2026-8674,CVE-2026-86805,CVE-2026-89092,CVE-2026-95512,CVE-2026-95818,CVE-2026-9672,CVE-2026-97399",
       "packages": {
         "total": 316,
-        "changed": 0,
+        "changed": 11,
         "added": 0,
         "removed": 0
       }
     },
     {
       "variant": "ubuntu",
-      "tag": "2.4.16-ubuntu-20261115.51",
+      "tag": "2.4.16-ubuntu-20261122.52",
       "cups": "2.4.16",
       "base_name": "docker.io/library/ubuntu:rolling",
-      "base_digest": "sha256:b5194b8e58989da0865ebc80078bf9f5f8742ec6a867c53f6ae699f6036756f7",
-      "base_previous": "sha256:262df65c0ec6bf8d9dcc87454f4330a05fae4b97825f45854af3b136666584c2",
+      "base_digest": "sha256:1c2a84ae3f2a24aeb97cded5b41f0211b441662f1a188cbd2e139e7625f6f1d6",
+      "base_previous": "sha256:b5194b8e58989da0865ebc80078bf9f5f8742ec6a867c53f6ae699f6036756f7",
       "published": true,
-      "reason": "17 atualizado(s), 0 novo(s), 0 removido(s)",
-      "cves": "CVE-2026-112390,CVE-2026-112391,CVE-2026-112392,CVE-2026-112393,CVE-2026-112394,CVE-2026-112395,CVE-2026-112397,CVE-2026-112399,CVE-2026-112400,CVE-2026-112401,CVE-2026-112405,CVE-2026-112891,CVE-2026-112893,CVE-2026-112894,CVE-2026-112896,CVE-2026-112898,CVE-2026-112900,CVE-2026-120451,CVE-2026-120452,CVE-2026-5119,CVE-2026-82560,CVE-2026-84243,CVE-2026-91097,CVE-2026-91098,CVE-2026-91099,CVE-2026-91101,CVE-2026-91102,CVE-2026-91103,CVE-2026-91104,CVE-2026-91105,CVE-2026-91106,CVE-2026-96636,CVE-2026-96637,CVE-2026-96638,CVE-2026-96640,CVE-2026-96641,CVE-2026-96642,CVE-2026-96643",
+      "reason": "7 atualizado(s), 0 novo(s), 0 removido(s)",
+      "cves": "CVE-2026-112402",
       "packages": {
         "total": 326,
-        "changed": 17,
+        "changed": 7,
         "added": 0,
         "removed": 0
       }

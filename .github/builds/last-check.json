@@ -1,37 +1,37 @@
 {
-  "checked_at": "2026-11-29T11:44:10Z",
-  "run": "https://github.com/cateim/cups/actions/runs/46258472713",
+  "checked_at": "2026-12-06T11:39:46Z",
+  "run": "https://github.com/cateim/cups/actions/runs/47644691465",
   "variants": [
     {
       "variant": "debian",
-      "tag": "2.4.10-debian-20261129.53",
+      "tag": "2.4.10-debian-20261206.54",
       "cups": "2.4.10",
       "base_name": "docker.io/library/debian:trixie-20261123-slim",
       "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
-      "base_previous": "sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2",
+      "base_previous": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
       "published": true,
-      "reason": "7 atualizado(s), 0 novo(s), 0 removido(s)",
-      "cves": "CVE-2026-107364,CVE-2026-107884,CVE-2026-111423,CVE-2026-112314,CVE-2026-112315,CVE-2026-112316,CVE-2026-112317,CVE-2026-112318,CVE-2026-112319,CVE-2026-112320,CVE-2026-112321,CVE-2026-112322,CVE-2026-112323,CVE-2026-118380,CVE-2026-11850,CVE-2026-119079,CVE-2026-124851,CVE-2026-71199,CVE-2026-71200",
+      "reason": "3 atualizado(s), 0 novo(s), 0 removido(s)",
+      "cves": "CVE-2026-107493,CVE-2026-107494,CVE-2026-107496,CVE-2026-120666,CVE-2026-121482,CVE-2026-124709,CVE-2026-35190,CVE-2026-84785,CVE-2026-84786,CVE-2026-88822,CVE-2026-88823,CVE-2026-95691,CVE-2026-95692",
       "packages": {
         "total": 316,
-        "changed": 7,
+        "changed": 3,
         "added": 0,
         "removed": 0
       }
     },
     {
       "variant": "ubuntu",
-      "tag": "2.4.16-ubuntu-20261129.53",
+      "tag": "2.4.16-ubuntu-20261206.54",
       "cups": "2.4.16",
       "base_name": "docker.io/library/ubuntu:stonking-20261117.1",
       "base_digest": "sha256:29ac5e68db830ab61b7d77c1ffdb78c73f0631de88a5d77bf4399868f64f38dd",
-      "base_previous": "sha256:1c2a84ae3f2a24aeb97cded5b41f0211b441662f1a188cbd2e139e7625f6f1d6",
+      "base_previous": "sha256:29ac5e68db830ab61b7d77c1ffdb78c73f0631de88a5d77bf4399868f64f38dd",
       "published": true,
-      "reason": "2 atualizado(s), 0 novo(s), 0 removido(s)",
-      "cves": "CVE-2026-88807",
+      "reason": "4 atualizado(s), 0 novo(s), 0 removido(s)",
+      "cves": "CVE-2026-107161,CVE-2026-129975",
       "packages": {
         "total": 326,
-        "changed": 2,
+        "changed": 4,
         "added": 0,
         "removed": 0
       }

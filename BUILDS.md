@@ -1,3 +1,8 @@
+## 2026-12-20 - reconstrucao
+
+- `2.4.10-debian-20261220.56`: 2 atualizado(s), 0 novo(s), 0 removido(s) de 316 pacotes. [relatorio](.github/builds/2.4.10-debian-20261220.56.md)
+- `2.4.16-ubuntu-20261220.56`: 23 atualizado(s), 0 novo(s), 0 removido(s) de 326 pacotes. CVEs: CVE-2021-31879, CVE-2026-111480, CVE-2026-111481, CVE-2026-111482, CVE-2026-111878, CVE-2026-111950 e mais 21. [relatorio](.github/builds/2.4.16-ubuntu-20261220.56.md)
+
 ## 2026-12-13 - reconstrucao
 
 - `2.4.10-debian-20261213.55`: 12 atualizado(s), 0 novo(s), 0 removido(s) de 316 pacotes. CVEs: CVE-2020-21594, CVE-2020-21595, CVE-2020-21596, CVE-2020-21597, CVE-2020-21598, CVE-2020-21599 e mais 56. [relatorio](.github/builds/2.4.10-debian-20261213.55.md)

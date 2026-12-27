@@ -1,3 +1,7 @@
+## 2026-12-27 - reconstrucao
+
+- `2.4.16-ubuntu-20261227.57`: 7 atualizado(s), 0 novo(s), 0 removido(s) de 326 pacotes. CVEs: CVE-2026-131918, CVE-2026-137717, CVE-2026-138338, CVE-2026-144713, CVE-2026-144714, CVE-2026-144716 e mais 3. [relatorio](.github/builds/2.4.16-ubuntu-20261227.57.md)
+
 ## 2026-12-20 - reconstrucao
 
 - `2.4.10-debian-20261220.56`: 2 atualizado(s), 0 novo(s), 0 removido(s) de 316 pacotes. [relatorio](.github/builds/2.4.10-debian-20261220.56.md)
